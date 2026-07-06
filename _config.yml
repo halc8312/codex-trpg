@@ -1,0 +1,15 @@
+title: "雨泊まりのあいだ"
+description: "心理的ホラーTRPGキャンペーン資料"
+url: "https://halc8312.github.io"
+baseurl: "/codex-trpg"
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | default: site.title }}</title>
+    <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-title" href="{{ '/' | relative_url }}">雨泊まりのあいだ</a>
+      <nav>
+        <a href="{{ '/campaign/18_start_here.html' | relative_url }}">開始手順</a>
+        <a href="{{ '/campaign/11_rules.html' | relative_url }}">ルール</a>
+        <a href="{{ '/campaign/13_pregenerated_pcs.html' | relative_url }}">PC</a>
+        <a href="{{ '/campaign/14_scenario_01_rain_count.html' | relative_url }}">第1話</a>
+      </nav>
+    </header>
+    <main class="content">
+      {{ content }}
+    </main>
+  </body>
+</html>
