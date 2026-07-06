@@ -12,6 +12,7 @@
 - システム: 独自重量ルール「雨泊システム」
 - 舞台: 1997年10月17日、雨泊療養院
 - 初回シナリオ: `campaign/14_scenario_01_rain_count.md`
+- GitHub Pages: https://halc8312.github.io/codex-trpg/
 
 ## まず読むファイル
 
